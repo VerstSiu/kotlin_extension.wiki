@@ -1,3 +1,3 @@
 Kotlin extension for android.
 
-* [lazy create](LazyCreate.md)
+* [lazy create](LazyCreate)
