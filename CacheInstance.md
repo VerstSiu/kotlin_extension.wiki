@@ -2,7 +2,7 @@
 
 See also:
 
-* [weak instance](/WeakInstance)
+* [weak instance](./WeakInstance)
 
 ## API List
 
