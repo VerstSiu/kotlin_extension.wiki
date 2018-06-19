@@ -3,3 +3,4 @@
 * [unit test](UnitTest)
 * [thread toggle](ThreadToggle)
 * [weak instance](WeakInstance)
+* [cache instance](CacheInstance)
