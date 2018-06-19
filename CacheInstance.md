@@ -1,5 +1,9 @@
 `duration` and `unit` is optional. And their default values are `2000L` and `TimeUnit.MILLISECONDS` for current version(1.0).
 
+See also:
+
+* [weak instance](/WeakInstance)
+
 ## API List
 
 ```kotlin
