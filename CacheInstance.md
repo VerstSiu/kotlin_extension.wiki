@@ -28,7 +28,7 @@ fun<R, T, P1, P2> weakCacheFun([duration: Long,] [unit: TimeUnit,] creator: (P1,
 
 ## Usage
 
-singleton weak property:
+singleton cache property:
 
 ```kotlin
 class MyClass {
@@ -37,7 +37,7 @@ class MyClass {
 }
 ```
 
-singleton param weak property:
+singleton param cache property:
 
 ```kotlin
 class MyPreference private constructor(context: Context) {
