@@ -6,6 +6,7 @@ Kotlin extension for android.
 * [unit test](UnitTest)
 * [thread toggle](ThreadToggle)
 * [weak instance](WeakInstance)
+* [boolean match](BooleanMatch)
 
 ## Extensions
 
