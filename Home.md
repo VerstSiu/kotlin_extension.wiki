@@ -13,3 +13,7 @@ Kotlin extension for android.
 guava:
 
 * [cache instance](CacheInstance)
+
+rxjava:
+
+* [rx thread toggle](RxThreadToggle)
