@@ -6,15 +6,15 @@ package com.ijoic.ktx.rxjava
 /*
  * Single
  */
-fun AsyncLooper.execute(scheduler: Scheduler, action: () -> Unit): Disposable
+fun execute(scheduler: Scheduler, action: Runnable): Disposable
 
-fun AsyncLooper.io(action: () -> Unit): Disposable
-fun AsyncLooper.compute(action: () -> Unit): Disposable
+fun io(action: Runnable): Disposable
+fun compute(action: Runnable): Disposable
 
 /*
  * Deliver execute result
  */
-fun<T> AsyncLooper.execute(fromAction: () -> T, toAction: (T) -> Unit[, from: Scheduler][, to: Scheduler])
+fun<T> execute(fromAction: () -> T, toAction: (T) -> Unit[, from: Scheduler][, to: Scheduler])
 ```
 
 ## Usage
@@ -25,12 +25,12 @@ single:
 val user = User()
 val userDao = UserDao()
 
-AsyncLooper.io { userDao.insert(user) }
+io { userDao.insert(user) }
 ```
 
 deliver:
 
 ```kotlin
 // default scheduler thread: io -> main
-AsyncLooper.execute({ genMessage() }, { showToast(it) })
+execute({ genMessage() }, { showToast(it) })
 ```
