@@ -4,12 +4,20 @@
 package com.ijoic.ktx.rxjava
 
 /*
- * Single
+ * Single(runnable)
  */
 fun execute(scheduler: Scheduler, action: Runnable): Disposable
 
 fun io(action: Runnable): Disposable
 fun compute(action: Runnable): Disposable
+
+/*
+ * Single(fun)
+ */
+fun execute(scheduler: Scheduler, action: () -> Unit): Disposable
+
+fun io(action: () -> Unit): Disposable
+fun compute(action: () -> Unit): Disposable
 
 /*
  * Deliver execute result
