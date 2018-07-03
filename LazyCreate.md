@@ -13,6 +13,7 @@ fun<T> T?.orCreate(creator: () -> T, onCreate: (T) -> Unit): T
  * public/internal/private property
  */
 fun<T> KMutableProperty0<T?>.getOrCreate(creator: () -> T): T
+fun<T> KMutableProperty0<T?>.replace(creator: () -> T): T
 
 /*
  * map
