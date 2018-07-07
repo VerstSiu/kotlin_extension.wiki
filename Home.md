@@ -7,12 +7,14 @@ Kotlin extension for android.
 * [thread toggle](ThreadToggle)
 * [weak instance](WeakInstance)
 * [boolean match](BooleanMatch)
+* [access preference](AccessPreference)
 
 ## Extensions
 
 base:
 
-* [string extension](StringExtension)
+* [string](StringExtension)
+* [shared preferences](SharedPrefsExtension)
 
 guava:
 
