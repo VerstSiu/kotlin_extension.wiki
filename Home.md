@@ -10,6 +10,10 @@ Kotlin extension for android.
 
 ## Extensions
 
+base:
+
+* [string extension](StringExtension)
+
 guava:
 
 * [cache instance](CacheInstance)
