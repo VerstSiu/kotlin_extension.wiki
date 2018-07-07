@@ -14,6 +14,7 @@ Kotlin extension for android.
 base:
 
 * [string](StringExtension)
+* [toast](ToastExtension)
 * [shared preferences](SharedPrefsExtension)
 
 guava:
