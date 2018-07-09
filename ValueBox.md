@@ -1,25 +1,37 @@
 ## API List
 
 ```kotlin
-package com.ijoic.ktx.util
+package com.ijoic.ktx.util.valuebox
 
-class ValueBox<T> {
-  var value: T
-}
+/*
+ * Base
+ */
+class ValueBox<T>(var value: T)
 
-fun<T> boxOf(defValue: T): ValueBox<T>
-fun<T> optionalBoxOf(defValue: T? = null): ValueBox<T?>
+/*
+ * Child
+ */
+class ByteBox([defValue: Byte])
+class ShortBox([defValue: Short])
+class IntBox([defValue: Int])
+class LongBox([defValue: Long])
+class FloatBox([defValue: Float])
+class DoubleBox([defValue: Double])
+class BooleanBox([defValue: Boolean])
+class CharBox([defValue: Char])
+
+class OptionalBox<T>([defValue: T?])
 ```
 
 ## Usage
 
 ```kotlin
-val boolBox = boxOf(false)
+val boolBox = BooleanBox(false)
 
 boolBox.value = true
 println("bool value: ${boolBx.value}") // bool value: true
 
-val stringBox = optionBoxOf<String>()
+val stringBox = OptionalBox<String>()
 
 stringBox.value = "Tony"
 println("string value: ${strinbBox.value}") // string value: Tony
