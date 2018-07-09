@@ -6,13 +6,14 @@ Kotlin extension for android.
 * [unit test](UnitTest)
 * [thread toggle](ThreadToggle)
 * [weak instance](WeakInstance)
-* [boolean match](BooleanMatch)
+* [value box](ValueBox)
 * [access preference](AccessPreference)
 
 ## Extensions
 
 base:
 
+* [boolean](BooleanMatch)
 * [string](StringExtension)
 * [toast](ToastExtension)
 * [shared preferences](SharedPrefsExtension)
