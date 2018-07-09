@@ -8,6 +8,7 @@ Kotlin extension for android.
 * [weak instance](WeakInstance)
 * [value box](ValueBox)
 * [access preference](AccessPreference)
+* [style config](StyleConfig)
 
 ## Extensions
 
