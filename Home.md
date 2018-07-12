@@ -14,6 +14,7 @@ Kotlin extension for android.
 
 base:
 
+* [int](IntExtension)
 * [boolean](BooleanMatch)
 * [string](StringExtension)
 * [toast](ToastExtension)
