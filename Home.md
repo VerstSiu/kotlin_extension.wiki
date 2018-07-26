@@ -10,12 +10,16 @@ base:
 * [weak instance](WeakInstance)
 * [value box](ValueBox)
 * [access preference](AccessPreference)
-* [style config](StyleConfig)
 
 router:
 
 * [action source](ActionSource)
 * [route to](RouteTo)
+
+widget:
+
+* [style config](StyleConfig)
+* [auto size text view](AutoSizeTextView)
 
 ## Extensions
 
