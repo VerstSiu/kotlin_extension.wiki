@@ -30,6 +30,7 @@ base:
 * [string](StringExtension)
 * [toast](ToastExtension)
 * [shared preferences](SharedPrefsExtension)
+* [perperty](Property)
 
 guava:
 
