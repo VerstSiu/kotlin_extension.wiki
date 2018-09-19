@@ -20,6 +20,7 @@ widget:
 
 * [style config](StyleConfig)
 * [auto size text view](AutoSizeTextView)
+* [bind view](BindView)
 
 ## Extensions
 
